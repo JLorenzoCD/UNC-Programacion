@@ -1,10 +1,6 @@
 # Combo 2
 ### (1) Defina $(\Sigma, \tau) \models \varphi$
-> Se escribe $(\Sigma, \tau) \models \varphi$, cuando $\varphi$ es verdadero para todo modelo de $(\Sigma, \tau)$.
-
-Dada una teoría elemental $(\Sigma, \tau)$ y una sentencia elemental pura $\varphi$ de tipo $\tau$, decimos que $\varphi$ es consecuencia semántica (o lógica) de $(\Sigma, \tau)$, y escribimos $(\Sigma, \tau) \models \varphi$, si y solo si para toda estructura $\mathbb{A}$ de tipo $\tau$:
-
-$$\text{Si } \mathbb{A} \models \Sigma, \text{ entonces } \mathbb{A} \models \varphi$$
+Dada una teoría elemental $(\Sigma, \tau)$ y una sentencia elemental pura $\varphi$ de tipo $\tau$, escribiremos $(\Sigma, \tau) \models \varphi$, cuando $\varphi$ es verdadero para todo modelo de $(\Sigma, \tau)$
 
 ### (2) Defina "Partición de $A$" y $R_{\mathcal{P}}$
 Dado un conjunto $A$ por una partición de $A$ entenderemos un conjunto $\mathcal{P}$ tal que:
@@ -37,8 +33,13 @@ x/\theta\;\tilde{\imath}\;y/\theta &
 $$
 La terna $(L/\theta,\tilde{s},\tilde{\imath})$ es llamada el cociente de $(L,s,i)$ sobre $\theta$ y la denotaremos con $(L,s,i)/\theta$, o como $\mathbb{L} / \theta$.
 
-Es **inambigüa**, debido a que el resultado de las operaciones no depende de los representantes elegidos en cada clase. Es decir, supongamos que $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$. Por definición de clase de equivalencia, esto significa que $(a, a') \in \theta$ y $(b, b') \in \theta$.
-Como $\theta$ es una **congruencia** de $\mathbb{L}$, es compatible con las operaciones fundamentales $s$ y $i$:
+Es **inambigüa**, debido a que el resultado de las operaciones no depende de los representantes elegidos en cada clase. Es decir, supongamos que $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$. Por definición de clase de equivalencia, esto significa que:
 
-* $(a \, s \, b, \, a' \, s \, b') \in \theta$, lo que implica $(a \, s \, b)/\theta = (a' \, s \, b')/\theta$.
-* $(a \, i \, b, \, a' \, i \, b') \in \theta$, lo que implica $(a \, i \, b)/\theta = (a' \, i \, b')/\theta$.
+- Operación $\tilde{s}$ (para la operación $\tilde{i}$ es análoga):
+    $$
+    a/\theta\;\tilde{s}\;b/\theta = (a\;s\;b)/\theta \quad \land \quad a'/\theta\;\tilde{s}\;b'/\theta = (a'\;s\;b')/\theta\\
+    $$
+    Como $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$, entonces
+    $$
+    a/\theta\;\tilde{s}\;b/\theta = a'/\theta\;\tilde{s}\;b'\ \theta \implies (a\;s\;b)/\theta = (a'\;s\;b')/\theta
+    $$

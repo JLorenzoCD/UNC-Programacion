@@ -50,9 +50,9 @@ $$
 x_0 \ge p_1 \ i \ \dots \ i \ p_k
 $$
 
-Si $p_i \neq x$ para $i = 1, \dots, k$, tenemos que $p_i \in P$, entonces por propiedad de filtro (2), $p_1 \ i \ \dots \ i \ p_k \in P$. Como $p_1 \ i \ \dots \ i \ p_k \le x_0$, de nuevo por propiedad de filtro (3), $x_0 \in P$, **absurdo**. Entonces $(x \in P \land y \in P) \lor x \in P \lor y \in P$.
+Si $p_i \neq x$ para $i = 1, \dots, k$, tenemos que $p_i \in P$, entonces por propiedad de filtro (2), $p_1 \ i \ \dots \ i \ p_k \in P$. Como $p_1 \ i \ \dots \ i \ p_k \le x_0$, de nuevo por propiedad de filtro (3), $x_0 \in P$, **absurdo**, entonces existe $p_j = x$ con $j \in \{1, \dots, k\}$.
 
-Si existe $p_j = x$ con $j \in \{1, \dots, k\}$, entonces $p_1 \ i \ \dots \ i \ p_k = p_1 \ i \ \dots \ i \ p_{j-1} \ i \ p_{j+1} \ i \ \dots \ i \ p_k \ i \ x$. Esto lo podemos repetir para cada $p_i$ que sea igual a $x$ y como $x \ i \ x = x$ tenemos que claramente hay $p'_1, \dots, p'_n \in P$ tales que $p_1 \ i \ \dots \ i \ p_k = p'_1 \ i \ \dots \ i \ p'_n \ i \ x$. Concluimos entonces que hay $p_1, \dots, p_n \in P$ tales que
+Entonces $p_1 \ i \ \dots \ i \ p_k = p_1 \ i \ \dots \ i \ p_{j-1} \ i \ p_{j+1} \ i \ \dots \ i \ p_k \ i \ x$. Esto lo podemos repetir para cada $p_i$ que sea igual a $x$ y como $x \ i \ x = x$ tenemos que claramente hay $p'_1, \dots, p'_n \in P$ tales que $p_1 \ i \ \dots \ i \ p_k = p'_1 \ i \ \dots \ i \ p'_n \ i \ x$. Concluimos entonces que hay $p_1, \dots, p_n \in P$ tales que
 $$
 p_1 \ i \ \dots \ i \ p_n \ i \ x \le x_0
 $$
@@ -61,31 +61,20 @@ $$
 q_1 \ i \ \dots \ i \ q_m \ i \ y \le x_0
 $$
 
-Si llamamos $p$ y $q$ a los siguientes elementos
+Si llamamos $p$ al siguiente elemento
 $$
-p = p_1 \ i \ \dots \ i \ p_n \qquad \text{y} \qquad q = q_1 \ i \ \dots \ i \ q_m
+p = p_1 \ i \ \dots \ i \ p_n \ i \ q_1 \ i \ \dots \ i \ q_m
 $$
-Usando que el $i$ es cota inferior y transitividad, tenemos que
+Haciendo algunas deducciones simples tenemos que:
 $$
-(p \ i \ x) \ i \ q \le (p \ i \ x) \le x_0 \qquad \text{y} \qquad (q \ i \ y) \ i \ p \le (q \ i \ y) \le x_0
+(p \ i \ x) \le x_0 \; \land \; (p \ i \ y) \le x_0 \implies (p \ i \ x) \; s \; (p \ i \ y) \le x_0
 $$
-Por asociativa de $i$
-$$
-(p \ i \ q) \ i \ x \le x_0 \qquad \text{y} \qquad (p \ i \ q) \ i \ y \le x_0
-$$
-Si llamamos $h = p \ i \ q$, tenemos que
-$$
-h \ i \ x \le x_0 \qquad \text{y} \qquad h \ i \ y \le x_0
-$$
-Ahora por la propiedad de que el $s$ es la menor cota superior tenemos que
-$$
-(h \ i \ x) \ s \ (h \ i \ y) \le x_0
-$$
+
 Pero como $(L, s, i)$ es distributivo, tenemos que
 $$
-(h \ i \ x) \ s \ (h \ i \ y) = h \ i \ (x \ s \ y)
+(p \ i \ x) \; s \; (p \ i \ y) \le x_0 \implies p \; i \; (x \ s \ y) \le x_0
 $$
-Por lo tanto $h \ i \ (x \ s \ y) \le x_0$. Pero como $p, q \in P$, entonces por la propiedad de los filtros (2), $h \in P$, y por hipótesis $x \ s \ y \in P$, entonces nuevamente por la propiedad de los filtros (2) tenemos que $h \ i \ (x \ s \ y) \in P$. Finalmente, como $h \ i \ (x \ s \ y) \le x_0$, por propiedad de los filtros (3) tenemos que $x_0 \in P$, **absurdo**. Entonces $x \in P \lor y \in P$.
+Como $p \in P$ y por hipótesis $x \ s \ y \in P$, entonces por la propiedad de los filtros (2) tenemos que $p \; i \; (x \ s \ y) \in P$. Finalmente, como $p \; i \; (x \ s \ y) \le x_0$, por propiedad de los filtros (3) tenemos que $x_0 \in P$, **absurdo**. Entonces $x \in P \lor y \in P$.
 
 Por lo que se demuestra (2), entonces $P \in \mathcal{F}$ es un filtro primo tal que $x_0 \notin P$ y $F \subseteq P$.
 

@@ -105,8 +105,8 @@ Supongamos que el lema vale para todo $\varphi \in F_k^\tau$ y probaremos que va
 $$
 \begin{array}{cl}
 & \mathbb{A} \models \varphi[\vec{a}] \quad \\
-& \Longleftrightarrow \quad \mathbb{A} \models \varphi_1[\vec{a}] \; \land \; \mathbb{A} \models \varphi_2[\vec{a}] \quad \\
-& \Longleftrightarrow \quad \mathbb{A} \models \varphi_1[\vec{b}] \; \land \; \mathbb{A} \models \varphi_2[\vec{b}] \quad \\
+& \Longleftrightarrow \quad \mathbb{A} \models \varphi_1[\vec{a}] \; \text{y} \; \mathbb{A} \models \varphi_2[\vec{a}] \quad \\
+& \Longleftrightarrow \quad \mathbb{A} \models \varphi_1[\vec{b}] \; \text{y} \; \mathbb{A} \models \varphi_2[\vec{b}] \quad \\
 & \Longleftrightarrow \quad \mathbb{A} \models \varphi[\vec{b}]
 \end{array}
 $$
@@ -128,4 +128,4 @@ $$
 
 Por lo tanto $\mathbb{A} \models \varphi[\vec{a}] \Longleftrightarrow \mathbb{A} \models \varphi[\vec{b}]$ para $\varphi \in F_{k+1}^\tau$.
 
-Entonces vale para $\varphi \in F^\tau$.
+Entonces por inducción, probamos que vale para $\varphi \in F^\tau$.

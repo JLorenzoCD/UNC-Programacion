@@ -86,9 +86,15 @@ Sean $(P, \le)$ y $(P', \le')$ posets. Supongamos $F$ es un isomorfismo de $(P, 
 > Nota: En este caso $F(S) = \{F(a) : a \in S\}$.
 
 **(a)** Sea $S \subseteq P$ y sea $a \in P$.
-- Supongamos que $a$ es cota superior de $S$ (veamos entonces que $F(a)$ es cota superior de $F(S)$). Sea $b' \in F(S)$ arbitrario; como $F$ es sobre, existe $b \in S$ tal que $b' = F(b)$. Entonces $b \le a$ y por ser $F$ un isomorfismo tenemos que $F(b) \le' F(a)$, es decir, $b' \le' F(a)$. Como $b' \in F(S)$ era arbitrario, tenemos que $F(a)$ es cota superior de $F(S)$.
-- Supongamos ahora que $F(a)$ es cota superior de $F(S)$ (veamos entonces que $a$ es cota superior de $S$). Sea $b \in S$ arbitrario. Entonces $F(b) \le' F(a)$ y por ser $F$ isomorfismo, tengo que $F^{-1}$ también es un homomorfismo. Por lo cual $F^{-1}(F(b)) \le F^{-1}(F(a))$, es decir, $b \le a$. Como $b \in S$ era arbitrario, tenemos que $a$ es cota superior de $S$.
+- $a$ es cota superior de $S \implies F(a)$ es cota superior de $F(S)$.
+
+  Sea $b' \in F(S)$ arbitrario; como $F$ es sobre, existe $b \in S$ tal que $b' = F(b)$. Entonces $b \le a$ y por ser $F$ un isomorfismo tenemos que $F(b) \le' F(a)$, es decir, $b' \le' F(a)$. Como $b' \in F(S)$ era arbitrario, tenemos que $F(a)$ es cota superior de $F(S)$.
+- $F(a)$ es cota superior de $F(S) \implies a$ es cota superior de $S$.
+
+  Sea $b \in S$ arbitrario. Entonces $F(b) \le' F(a)$ y por ser $F$ isomorfismo, tengo que $F^{-1}$ también es un homomorfismo. Por lo cual $F^{-1}(F(b)) \le F^{-1}(F(a))$, es decir, $b \le a$. Como $b \in S$ era arbitrario, tenemos que $a$ es cota superior de $S$.
 
 **(b)** Sea $S \subseteq P$.
-- Supongamos que existe $a = \sup(S)$ (veamos entonces que $F(a) = \sup(F(S))$). Por (a) tenemos que $F(a)$ es una cota superior de $F(S)$ arbitraria (falta ver que es la menor de ellas). Supongamos $b' \in P'$ es cota superior de $F(S)$. Como $F$ es sobre, existe $b \in P$ tal que $b' = F(b)$. Es decir, $F(b)$ es cota superior de $F(S)$, entonces por (a) tenemos que $b$ es cota superior de $S$. Como $a = \sup(S)$, se da que $a \le b$ y como $F$ es un isomorfismo, $F(a) \le' F(b)$, es decir, $F(a) \le' b'$. Pero como $b'$ era una cota superior arbitraria de $F(S)$, probamos que $F(a)$ es la menor cota superior. Entonces $F(a) = \sup(F(S))$, por lo tanto existe $\sup(F(S))$.
-- Si existe $\sup(F(S))$ entonces existe $\sup(S)$, es análogo al anterior.
+- $a = \sup(S) \implies F(a) = \sup(F(S))$.
+
+  Por (a) tenemos que $F(a)$ es una cota superior de $F(S)$ arbitraria (falta ver que es la menor de ellas). Supongamos $b' \in P'$ es cota superior de $F(S)$. Como $F$ es sobre, existe $b \in P$ tal que $b' = F(b)$. Es decir, $F(b)$ es cota superior de $F(S)$, entonces por (a) tenemos que $b$ es cota superior de $S$. Como $a = \sup(S)$, se da que $a \le b$ y como $F$ es un isomorfismo, $F(a) \le' F(b)$, es decir, $F(a) \le' b'$. Pero como $b'$ era una cota superior arbitraria de $F(S)$, probamos que $F(a)$ es la menor cota superior. Entonces $F(a) = \sup(F(S))$, por lo tanto existe $\sup(F(S))$.
+- $F(a) = \sup(F(S)) \implies a = \sup(S)$, es análogo al anterior.

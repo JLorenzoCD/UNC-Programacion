@@ -16,7 +16,7 @@ Sea $(\Sigma, \tau)$ una teoría.
 - Si $J_i \in \{\alpha\,\text{AXIOMALOGICO}, \alpha\,\text{CONCLUSION}, \alpha\,\text{HIPOTESIS}\bar{k}\}$, entonces $\tilde{J}_i = J_i$.
 - Si $J_i = \alpha\,R(\bar{l}_1, \dots, \bar{l}_k)$ y $R$ alguna regla, entonces $\tilde{J}_i = \alpha\,R(\overline{l_1 + h}, \dots, \overline{l_k + h})$.
 
-Es fácil chequear que $(\alpha_1 \cdots \alpha_h \varphi_1 \cdots \varphi_m, I_1 \cdots I_h \tilde{J}_1 \cdots \tilde{J}_m)$ es una prueba formal de $\varphi$ en $(\Sigma, \tau)$.
+Es fácil chequear que $(\alpha_1 \cdots \alpha_h \psi_1 \cdots \psi_m, I_1 \cdots I_h \tilde{J}_1 \cdots \tilde{J}_m)$ es una prueba formal de $\varphi$ en $(\Sigma, \tau)$.
 
 **(2)** Notar que
 $$

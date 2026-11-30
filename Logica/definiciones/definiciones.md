@@ -6,8 +6,8 @@ Lemma 7.39. Sea $\bm{J} \in Just^+$. Hay únicos $n \ge 1$ y $J_1 , \cdots , J_n
 
 Dada $\bm{J} \in Just^+$ , usaremos $n(\bm{J})$ y $J_1 , \cdots , J_{n(J)}$ para denotar los únicos $n$ y $J_1 , \cdots , J_n$ cuya existencia garantiza el lema anterior.
 
-### (2) Defina "par adecuado de tipo $\tau$" (No hace falta que defina cuando $J \in Just^+$ es balanceada)
-Es un par $(\bm{\varphi}, J) \in S^{\tau+} \times Just^+$ tal que $n(\bm{\varphi}) = n (J)$ y $J$ es balanceada.
+### (2) Defina "par adecuado de tipo $\tau$" (No hace falta que defina cuando $\bm{J} \in Just^+$ es balanceada)
+Es un par $(\bm{\varphi}, \bm{J}) \in S^{\tau+} \times Just^+$ tal que $n(\bm{\varphi}) = n (\bm{J})$ y $\bm{J}$ es balanceada.
 
 > $\bm{\varphi} = \varphi_1, \dots, \varphi_n$, con $n \ge 1$. </br>
 > $\bm{J} = J_1 \cdots J_n$, con $n \ge 1$.
@@ -19,7 +19,7 @@ $$
 es modelo de }T\text{ y }\mathbb{A}\vDash\varphi\}
 $$
 
-> Es decir, es la clase de todas las estructuras $\mathbb{A}$ de tipo $\tau$ tales que $\mathbb{A} \models \Sigma$ y $\mathbb{A} \models \varphi$.
+> Es decir, es el conjunto de todas las estructuras $\mathbb{A}$ de tipo $\tau$ tales que $\mathbb{A} \models \Sigma$ y $\mathbb{A} \models \varphi$.
 
 ### (4) Dados $\varphi =_d \varphi(v_1, \dots, v_n)$, $\mathbb{A}$ una estructura de tipo $\tau$ y $a_1, \dots, a_n \in A$, defina que significa $\mathbb{A} \models \varphi[a_1, \dots, a_n]$ (i.e. Convención notacional 4 de la Guía 11)
 
@@ -40,23 +40,32 @@ x/\theta\;\tilde{\imath}\;y/\theta &
 $$
 La 6-upla $(L/\theta,\tilde{s},\tilde{\imath},^{\tilde{c}},0/\theta,1/\theta)$ es llamada el cociente de $(L,s,i,^{c},0,1)$ sobre $\theta$ y la denotaremos con $(L,s,i,^{c},0,1)/\theta$, o como $\mathbb{L} / \theta$.
 
-Es **inambigüa**, debido a que el resultado de las operaciones no depende de los representantes elegidos en cada clase. Es decir, supongamos que $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$. Por definición de clase de equivalencia, esto significa que $(a, a') \in \theta$ y $(b, b') \in \theta$.
-Como $\theta$ es una **congruencia** de $\mathbb{L}$, es compatible con las operaciones fundamentales $s$, $i$ y $^c$:
+Es **inambigüa**, debido a que el resultado de las operaciones no depende de los representantes elegidos en cada clase. Es decir, supongamos que $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$. Por definición de clase de equivalencia, esto significa que:
 
-* $(a \, s \, b, \, a' \, s \, b') \in \theta$, lo que implica $(a \, s \, b)/\theta = (a' \, s \, b')/\theta$.
-* $(a \, i \, b, \, a' \, i \, b') \in \theta$, lo que implica $(a \, i \, b)/\theta = (a' \, i \, b')/\theta$.
-* $(a^c, \, (a')^c) \in \theta$, lo que implica $(a^c)/\theta = ((a')^c)/\theta$.
+- Operación $\tilde{s}$ (para la operación $\tilde{i}$ es análoga):
+    $$
+    a/\theta\;\tilde{s}\;b/\theta = (a\;s\;b)/\theta \quad \land \quad a'/\theta\;\tilde{s}\;b'/\theta = (a'\;s\;b')/\theta\\
+    $$
+    Como $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$, entonces
+    $$
+    a/\theta\;\tilde{s}\;b/\theta = a'/\theta\;\tilde{s}\;b'\ \theta \implies (a\;s\;b)/\theta = (a'\;s\;b')/\theta
+    $$
+
+- Operación $\tilde{c}$:
+    $$
+    (a/\theta)^{\tilde{c}} = a^{c}/\theta \quad \land \quad (a'/\theta)^{\tilde{c}} = a'^{c}/\theta \\
+    $$
+    Como $a/\theta = a'/\theta$, entonces
+    $$
+    (a/\theta)^{\tilde{c}} = (a'/\theta)^{\tilde{c}} \implies a^{c}/\theta = a'^{c}/\theta \\
+    $$
 
 
 ---
 ---
 # Combo 2
 ### (1) Defina $(\Sigma, \tau) \models \varphi$
-> Se escribe $(\Sigma, \tau) \models \varphi$, cuando $\varphi$ es verdadero para todo modelo de $(\Sigma, \tau)$.
-
-Dada una teoría elemental $(\Sigma, \tau)$ y una sentencia elemental pura $\varphi$ de tipo $\tau$, decimos que $\varphi$ es consecuencia semántica (o lógica) de $(\Sigma, \tau)$, y escribimos $(\Sigma, \tau) \models \varphi$, si y solo si para toda estructura $\mathbb{A}$ de tipo $\tau$:
-
-$$\text{Si } \mathbb{A} \models \Sigma, \text{ entonces } \mathbb{A} \models \varphi$$
+Dada una teoría elemental $(\Sigma, \tau)$ y una sentencia elemental pura $\varphi$ de tipo $\tau$, escribiremos $(\Sigma, \tau) \models \varphi$, cuando $\varphi$ es verdadero para todo modelo de $(\Sigma, \tau)$
 
 ### (2) Defina "Partición de $A$" y $R_{\mathcal{P}}$
 Dado un conjunto $A$ por una partición de $A$ entenderemos un conjunto $\mathcal{P}$ tal que:
@@ -89,11 +98,16 @@ x/\theta\;\tilde{\imath}\;y/\theta &
 $$
 La terna $(L/\theta,\tilde{s},\tilde{\imath})$ es llamada el cociente de $(L,s,i)$ sobre $\theta$ y la denotaremos con $(L,s,i)/\theta$, o como $\mathbb{L} / \theta$.
 
-Es **inambigüa**, debido a que el resultado de las operaciones no depende de los representantes elegidos en cada clase. Es decir, supongamos que $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$. Por definición de clase de equivalencia, esto significa que $(a, a') \in \theta$ y $(b, b') \in \theta$.
-Como $\theta$ es una **congruencia** de $\mathbb{L}$, es compatible con las operaciones fundamentales $s$ y $i$:
+Es **inambigüa**, debido a que el resultado de las operaciones no depende de los representantes elegidos en cada clase. Es decir, supongamos que $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$. Por definición de clase de equivalencia, esto significa que:
 
-* $(a \, s \, b, \, a' \, s \, b') \in \theta$, lo que implica $(a \, s \, b)/\theta = (a' \, s \, b')/\theta$.
-* $(a \, i \, b, \, a' \, i \, b') \in \theta$, lo que implica $(a \, i \, b)/\theta = (a' \, i \, b')/\theta$.
+- Operación $\tilde{s}$ (para la operación $\tilde{i}$ es análoga):
+    $$
+    a/\theta\;\tilde{s}\;b/\theta = (a\;s\;b)/\theta \quad \land \quad a'/\theta\;\tilde{s}\;b'/\theta = (a'\;s\;b')/\theta\\
+    $$
+    Como $a/\theta = a'/\theta$ y $b/\theta = b'/\theta$, entonces
+    $$
+    a/\theta\;\tilde{s}\;b/\theta = a'/\theta\;\tilde{s}\;b'\ \theta \implies (a\;s\;b)/\theta = (a'\;s\;b')/\theta
+    $$
 
 
 ---

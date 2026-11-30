@@ -52,9 +52,9 @@ $$
 x_0 \ge p_1 \ i \ \dots \ i \ p_k
 $$
 
-Si $p_i \neq x$ para $i = 1, \dots, k$, tenemos que $p_i \in P$, entonces por propiedad de filtro (2), $p_1 \ i \ \dots \ i \ p_k \in P$. Como $p_1 \ i \ \dots \ i \ p_k \le x_0$, de nuevo por propiedad de filtro (3), $x_0 \in P$, **absurdo**. Entonces $(x \in P \land y \in P) \lor x \in P \lor y \in P$.
+Si $p_i \neq x$ para $i = 1, \dots, k$, tenemos que $p_i \in P$, entonces por propiedad de filtro (2), $p_1 \ i \ \dots \ i \ p_k \in P$. Como $p_1 \ i \ \dots \ i \ p_k \le x_0$, de nuevo por propiedad de filtro (3), $x_0 \in P$, **absurdo**, entonces existe $p_j = x$ con $j \in \{1, \dots, k\}$.
 
-Si existe $p_j = x$ con $j \in \{1, \dots, k\}$, entonces $p_1 \ i \ \dots \ i \ p_k = p_1 \ i \ \dots \ i \ p_{j-1} \ i \ p_{j+1} \ i \ \dots \ i \ p_k \ i \ x$. Esto lo podemos repetir para cada $p_i$ que sea igual a $x$ y como $x \ i \ x = x$ tenemos que claramente hay $p'_1, \dots, p'_n \in P$ tales que $p_1 \ i \ \dots \ i \ p_k = p'_1 \ i \ \dots \ i \ p'_n \ i \ x$. Concluimos entonces que hay $p_1, \dots, p_n \in P$ tales que
+Entonces $p_1 \ i \ \dots \ i \ p_k = p_1 \ i \ \dots \ i \ p_{j-1} \ i \ p_{j+1} \ i \ \dots \ i \ p_k \ i \ x$. Esto lo podemos repetir para cada $p_i$ que sea igual a $x$ y como $x \ i \ x = x$ tenemos que claramente hay $p'_1, \dots, p'_n \in P$ tales que $p_1 \ i \ \dots \ i \ p_k = p'_1 \ i \ \dots \ i \ p'_n \ i \ x$. Concluimos entonces que hay $p_1, \dots, p_n \in P$ tales que
 $$
 p_1 \ i \ \dots \ i \ p_n \ i \ x \le x_0
 $$
@@ -63,31 +63,20 @@ $$
 q_1 \ i \ \dots \ i \ q_m \ i \ y \le x_0
 $$
 
-Si llamamos $p$ y $q$ a los siguientes elementos
+Si llamamos $p$ al siguiente elemento
 $$
-p = p_1 \ i \ \dots \ i \ p_n \qquad \text{y} \qquad q = q_1 \ i \ \dots \ i \ q_m
+p = p_1 \ i \ \dots \ i \ p_n \ i \ q_1 \ i \ \dots \ i \ q_m
 $$
-Usando que el $i$ es cota inferior y transitividad, tenemos que
+Haciendo algunas deducciones simples tenemos que:
 $$
-(p \ i \ x) \ i \ q \le (p \ i \ x) \le x_0 \qquad \text{y} \qquad (q \ i \ y) \ i \ p \le (q \ i \ y) \le x_0
+(p \ i \ x) \le x_0 \; \land \; (p \ i \ y) \le x_0 \implies (p \ i \ x) \; s \; (p \ i \ y) \le x_0
 $$
-Por asociativa de $i$
-$$
-(p \ i \ q) \ i \ x \le x_0 \qquad \text{y} \qquad (p \ i \ q) \ i \ y \le x_0
-$$
-Si llamamos $h = p \ i \ q$, tenemos que
-$$
-h \ i \ x \le x_0 \qquad \text{y} \qquad h \ i \ y \le x_0
-$$
-Ahora por la propiedad de que el $s$ es la menor cota superior tenemos que
-$$
-(h \ i \ x) \ s \ (h \ i \ y) \le x_0
-$$
+
 Pero como $(L, s, i)$ es distributivo, tenemos que
 $$
-(h \ i \ x) \ s \ (h \ i \ y) = h \ i \ (x \ s \ y)
+(p \ i \ x) \; s \; (p \ i \ y) \le x_0 \implies p \; i \; (x \ s \ y) \le x_0
 $$
-Por lo tanto $h \ i \ (x \ s \ y) \le x_0$. Pero como $p, q \in P$, entonces por la propiedad de los filtros (2), $h \in P$, y por hipótesis $x \ s \ y \in P$, entonces nuevamente por la propiedad de los filtros (2) tenemos que $h \ i \ (x \ s \ y) \in P$. Finalmente, como $h \ i \ (x \ s \ y) \le x_0$, por propiedad de los filtros (3) tenemos que $x_0 \in P$, **absurdo**. Entonces $x \in P \lor y \in P$.
+Como $p \in P$ y por hipótesis $x \ s \ y \in P$, entonces por la propiedad de los filtros (2) tenemos que $p \; i \; (x \ s \ y) \in P$. Finalmente, como $p \; i \; (x \ s \ y) \le x_0$, por propiedad de los filtros (3) tenemos que $x_0 \in P$, **absurdo**. Entonces $x \in P \lor y \in P$.
 
 Por lo que se demuestra (2), entonces $P \in \mathcal{F}$ es un filtro primo tal que $x_0 \notin P$ y $F \subseteq P$.
 
@@ -232,8 +221,8 @@ Supongamos que el lema vale para todo $\varphi \in F_k^\tau$ y probaremos que va
 $$
 \begin{array}{cl}
 & \mathbb{A} \models \varphi[\vec{a}] \quad \\
-& \Longleftrightarrow \quad \mathbb{A} \models \varphi_1[\vec{a}] \; \land \; \mathbb{A} \models \varphi_2[\vec{a}] \quad \\
-& \Longleftrightarrow \quad \mathbb{A} \models \varphi_1[\vec{b}] \; \land \; \mathbb{A} \models \varphi_2[\vec{b}] \quad \\
+& \Longleftrightarrow \quad \mathbb{A} \models \varphi_1[\vec{a}] \; \text{y} \; \mathbb{A} \models \varphi_2[\vec{a}] \quad \\
+& \Longleftrightarrow \quad \mathbb{A} \models \varphi_1[\vec{b}] \; \text{y} \; \mathbb{A} \models \varphi_2[\vec{b}] \quad \\
 & \Longleftrightarrow \quad \mathbb{A} \models \varphi[\vec{b}]
 \end{array}
 $$
@@ -255,7 +244,7 @@ $$
 
 Por lo tanto $\mathbb{A} \models \varphi[\vec{a}] \Longleftrightarrow \mathbb{A} \models \varphi[\vec{b}]$ para $\varphi \in F_{k+1}^\tau$.
 
-Entonces vale para $\varphi \in F^\tau$.
+Entonces por inducción, probamos que vale para $\varphi \in F^\tau$.
 
 
 ---
@@ -357,7 +346,7 @@ $$
 $$
 Por lo que debemos probar que $T \vdash ((\varphi_1 \lor (\varphi_2 \lor \varphi_3)) \leftrightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3))$. Su prueba formal es:
 
-$$\begin{array}{ll} 1.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{HIPOTESIS}\bar{1} \\ 2.\ \varphi_1 & \text{HIPOTESIS}\bar{2} \\ 3.\ (\varphi_1 \lor \varphi_2) & \text{DISJUNCIONINTRODUCCION}(3) \\ 4.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{2}\text{DISJUNCIONINTRODUCCION}(3) \\ 5.\ (\varphi_1 \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 6.\ (\varphi_2 \lor \varphi_3) & \text{HIPOTESIS}\bar{3} \\ 7.\ \varphi_2 & \text{HIPOTESIS}\bar{4} \\ 8.\ (\varphi_1 \lor \varphi_2) & \text{DISJUNCIONINTRODUCCION}(7) \\ 9.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{4}\text{DISJUNCIONINTRODUCCION}(8) \\ 10.\ (\varphi_2 \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 11.\ \varphi_3 & \text{HIPOTESIS}\bar{5} \\ 12.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{5}\text{DISJUNCIONINTRODUCCION}(11) \\ 13.\ (\varphi_3 \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 14.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{3}\text{DIVISIONPORCASOS}(6, 10, 13) \\ 15.\ ((\varphi_2 \lor \varphi_3) \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 16.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{1}\text{DIVISIONPORCASOS}(1, 5, 15) \\ 17.\ ((\varphi_1 \lor (\varphi_2 \lor \varphi_3)) \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 18.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{HIPOTESIS}\bar{6} \\ 19.\ (\varphi_1 \lor \varphi_2) & \text{HIPOTESIS}\bar{7} \\ 20.\ \varphi_1 & \text{HIPOTESIS}\bar{8} \\ 21.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\bar{8}\text{DISJUNCIONINTRODUCCION}(19) \\ 22.\ (\varphi_1 \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 23.\ \varphi_2 & \text{HIPOTESIS}\bar{9} \\ 24.\ (\varphi_2 \lor \varphi_3) & \text{DISJUNCIONINTRODUCCION}(23) \\ 25.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\bar{9}\text{DISJUNCIONINTRODUCCION}(24) \\ 26.\ (\varphi_2 \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 27.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\bar{7}\text{DIVISIONPORCASOS}(19, 22, 16) \\ 28.\ ((\varphi_1 \lor \varphi_2) \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 29.\ \varphi_3 & \text{HIPOTESIS}\overline{10} \\ 30.\ (\varphi_2 \lor \varphi_3) & \text{DISJUNCIONINTRODUCCION}(29) \\ 31.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\overline{10}\text{DISJUNCIONINTRODUCCION}(30) \\ 32.\ (\varphi_3 \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 33.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\bar{6}\text{DIVISIONPORCASOS}(18, 28, 32) \\ 34.\ ((((\varphi_1 \lor \varphi_2) \lor \varphi_3)) \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 35.\ ((\varphi_1 \lor (\varphi_2 \lor \varphi_3)) \leftrightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{EQUIVALENCIAINTRODUCCION}(17, 34) \end{array}$$
+$$\begin{array}{ll} 1.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{HIPOTESIS}\bar{1} \\ 2.\ \varphi_1 & \text{HIPOTESIS}\bar{2} \\ 3.\ (\varphi_1 \lor \varphi_2) & \text{DISJUNCIONINTRODUCCION}(2) \\ 4.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{2}\text{DISJUNCIONINTRODUCCION}(3) \\ 5.\ (\varphi_1 \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 6.\ (\varphi_2 \lor \varphi_3) & \text{HIPOTESIS}\bar{3} \\ 7.\ \varphi_2 & \text{HIPOTESIS}\bar{4} \\ 8.\ (\varphi_1 \lor \varphi_2) & \text{DISJUNCIONINTRODUCCION}(7) \\ 9.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{4}\text{DISJUNCIONINTRODUCCION}(8) \\ 10.\ (\varphi_2 \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 11.\ \varphi_3 & \text{HIPOTESIS}\bar{5} \\ 12.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{5}\text{DISJUNCIONINTRODUCCION}(11) \\ 13.\ (\varphi_3 \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 14.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{3}\text{DIVISIONPORCASOS}(6, 10, 13) \\ 15.\ ((\varphi_2 \lor \varphi_3) \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 16.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{TESIS}\bar{1}\text{DIVISIONPORCASOS}(1, 5, 15) \\ 17.\ ((\varphi_1 \lor (\varphi_2 \lor \varphi_3)) \rightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{CONCLUSION} \\ 18.\ ((\varphi_1 \lor \varphi_2) \lor \varphi_3) & \text{HIPOTESIS}\bar{6} \\ 19.\ (\varphi_1 \lor \varphi_2) & \text{HIPOTESIS}\bar{7} \\ 20.\ \varphi_1 & \text{HIPOTESIS}\bar{8} \\ 21.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\bar{8}\text{DISJUNCIONINTRODUCCION}(19) \\ 22.\ (\varphi_1 \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 23.\ \varphi_2 & \text{HIPOTESIS}\bar{9} \\ 24.\ (\varphi_2 \lor \varphi_3) & \text{DISJUNCIONINTRODUCCION}(23) \\ 25.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\bar{9}\text{DISJUNCIONINTRODUCCION}(24) \\ 26.\ (\varphi_2 \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 27.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\bar{7}\text{DIVISIONPORCASOS}(19, 22, 16) \\ 28.\ ((\varphi_1 \lor \varphi_2) \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 29.\ \varphi_3 & \text{HIPOTESIS}\overline{10} \\ 30.\ (\varphi_2 \lor \varphi_3) & \text{DISJUNCIONINTRODUCCION}(29) \\ 31.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\overline{10}\text{DISJUNCIONINTRODUCCION}(30) \\ 32.\ (\varphi_3 \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 33.\ (\varphi_1 \lor (\varphi_2 \lor \varphi_3)) & \text{TESIS}\bar{6}\text{DIVISIONPORCASOS}(18, 28, 32) \\ 34.\ ((((\varphi_1 \lor \varphi_2) \lor \varphi_3)) \rightarrow (\varphi_1 \lor (\varphi_2 \lor \varphi_3))) & \text{CONCLUSION} \\ 35.\ ((\varphi_1 \lor (\varphi_2 \lor \varphi_3)) \leftrightarrow ((\varphi_1 \lor \varphi_2) \lor \varphi_3)) & \text{EQUIVALENCIAINTRODUCCION}(17, 34) \end{array}$$
 
 Por lo que se cumple la propiedad (6)
 
@@ -382,7 +371,7 @@ Sea $(\Sigma, \tau)$ una teoría.
 - Si $J_i \in \{\alpha\,\text{AXIOMALOGICO}, \alpha\,\text{CONCLUSION}, \alpha\,\text{HIPOTESIS}\bar{k}\}$, entonces $\tilde{J}_i = J_i$.
 - Si $J_i = \alpha\,R(\bar{l}_1, \dots, \bar{l}_k)$ y $R$ alguna regla, entonces $\tilde{J}_i = \alpha\,R(\overline{l_1 + h}, \dots, \overline{l_k + h})$.
 
-Es fácil chequear que $(\alpha_1 \cdots \alpha_h \varphi_1 \cdots \varphi_m, I_1 \cdots I_h \tilde{J}_1 \cdots \tilde{J}_m)$ es una prueba formal de $\varphi$ en $(\Sigma, \tau)$.
+Es fácil chequear que $(\alpha_1 \cdots \alpha_h \psi_1 \cdots \psi_m, I_1 \cdots I_h \tilde{J}_1 \cdots \tilde{J}_m)$ es una prueba formal de $\varphi$ en $(\Sigma, \tau)$.
 
 **(2)** Notar que
 $$
@@ -504,7 +493,7 @@ Entonces $F$ es un isomorfismo de $(L, s, i)$ en $(L', s', i')$.
 ---
 # Combo 5
 ### Teorema (Teorema de Completitud)
-Sea $T = (\Sigma, \tau)$ una teoría de primer orden. Si $\mathbb{T} \models \varphi$ entonces $T \vdash \varphi$.
+Sea $T = (\Sigma, \tau)$ una teoría de primer orden. Si $T \models \varphi$ entonces $T \vdash \varphi$.
 > Haga solo el caso en que $\tau$ tiene una cantidad infinita de nombres de cte que no ocurren en las sentencias de $\Sigma$. En la exposición de la prueba no es necesario que demuestre los ítems (1) y (5).
 
 #### Proof
@@ -626,7 +615,7 @@ Por lo que (4) esta probado por inducción.
 ---
 # Combo 6
 ### Teorema (Teorema de Completitud)
-Sea $T = (\Sigma, \tau)$ una teoría de primer orden. Si $\mathbb{T} \models \varphi$ entonces $T \vdash \varphi$.
+Sea $T = (\Sigma, \tau)$ una teoría de primer orden. Si $T \models \varphi$ entonces $T \vdash \varphi$.
 > Haga solo el caso en que $\tau$ tiene una cantidad infinita de nombres de cte que no ocurren en las sentencias de $\Sigma$. En la exposición de la prueba no es necesario que demuestre los ítems: (1), (2), (3) y (4).
 
 #### Proof
@@ -848,9 +837,15 @@ Sean $(P, \le)$ y $(P', \le')$ posets. Supongamos $F$ es un isomorfismo de $(P, 
 > Nota: En este caso $F(S) = \{F(a) : a \in S\}$.
 
 **(a)** Sea $S \subseteq P$ y sea $a \in P$.
-- Supongamos que $a$ es cota superior de $S$ (veamos entonces que $F(a)$ es cota superior de $F(S)$). Sea $b' \in F(S)$ arbitrario; como $F$ es sobre, existe $b \in S$ tal que $b' = F(b)$. Entonces $b \le a$ y por ser $F$ un isomorfismo tenemos que $F(b) \le' F(a)$, es decir, $b' \le' F(a)$. Como $b' \in F(S)$ era arbitrario, tenemos que $F(a)$ es cota superior de $F(S)$.
-- Supongamos ahora que $F(a)$ es cota superior de $F(S)$ (veamos entonces que $a$ es cota superior de $S$). Sea $b \in S$ arbitrario. Entonces $F(b) \le' F(a)$ y por ser $F$ isomorfismo, tengo que $F^{-1}$ también es un homomorfismo. Por lo cual $F^{-1}(F(b)) \le F^{-1}(F(a))$, es decir, $b \le a$. Como $b \in S$ era arbitrario, tenemos que $a$ es cota superior de $S$.
+- $a$ es cota superior de $S \implies F(a)$ es cota superior de $F(S)$.
+
+  Sea $b' \in F(S)$ arbitrario; como $F$ es sobre, existe $b \in S$ tal que $b' = F(b)$. Entonces $b \le a$ y por ser $F$ un isomorfismo tenemos que $F(b) \le' F(a)$, es decir, $b' \le' F(a)$. Como $b' \in F(S)$ era arbitrario, tenemos que $F(a)$ es cota superior de $F(S)$.
+- $F(a)$ es cota superior de $F(S) \implies a$ es cota superior de $S$.
+
+  Sea $b \in S$ arbitrario. Entonces $F(b) \le' F(a)$ y por ser $F$ isomorfismo, tengo que $F^{-1}$ también es un homomorfismo. Por lo cual $F^{-1}(F(b)) \le F^{-1}(F(a))$, es decir, $b \le a$. Como $b \in S$ era arbitrario, tenemos que $a$ es cota superior de $S$.
 
 **(b)** Sea $S \subseteq P$.
-- Supongamos que existe $a = \sup(S)$ (veamos entonces que $F(a) = \sup(F(S))$). Por (a) tenemos que $F(a)$ es una cota superior de $F(S)$ arbitraria (falta ver que es la menor de ellas). Supongamos $b' \in P'$ es cota superior de $F(S)$. Como $F$ es sobre, existe $b \in P$ tal que $b' = F(b)$. Es decir, $F(b)$ es cota superior de $F(S)$, entonces por (a) tenemos que $b$ es cota superior de $S$. Como $a = \sup(S)$, se da que $a \le b$ y como $F$ es un isomorfismo, $F(a) \le' F(b)$, es decir, $F(a) \le' b'$. Pero como $b'$ era una cota superior arbitraria de $F(S)$, probamos que $F(a)$ es la menor cota superior. Entonces $F(a) = \sup(F(S))$, por lo tanto existe $\sup(F(S))$.
-- Si existe $\sup(F(S))$ entonces existe $\sup(S)$, es análogo al anterior.
+- $a = \sup(S) \implies F(a) = \sup(F(S))$.
+
+  Por (a) tenemos que $F(a)$ es una cota superior de $F(S)$ arbitraria (falta ver que es la menor de ellas). Supongamos $b' \in P'$ es cota superior de $F(S)$. Como $F$ es sobre, existe $b \in P$ tal que $b' = F(b)$. Es decir, $F(b)$ es cota superior de $F(S)$, entonces por (a) tenemos que $b$ es cota superior de $S$. Como $a = \sup(S)$, se da que $a \le b$ y como $F$ es un isomorfismo, $F(a) \le' F(b)$, es decir, $F(a) \le' b'$. Pero como $b'$ era una cota superior arbitraria de $F(S)$, probamos que $F(a)$ es la menor cota superior. Entonces $F(a) = \sup(F(S))$, por lo tanto existe $\sup(F(S))$.
+- $F(a) = \sup(F(S)) \implies a = \sup(S)$, es análogo al anterior.
