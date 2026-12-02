@@ -332,6 +332,8 @@ Dado un tipo $\tau=(\mathcal{C},\mathcal{F},\mathcal{R},a)$ los términos elemen
 4. Si $f\in\mathcal{F}_{n}$, con $n\geq1$ y $t_{1},...,t_{n}$ son términos elementales de tipo $\tau$, entonces la palabra $f(t_{1},...,t_{n})$ es un término elemental de tipo $\tau$
 5. Una palabra es un término elemental de tipo $\tau$ si y solo si se puede construir usando las clausulas anteriores
 
+> Esta definición no es matemáticamente precisa.
+
 ### (2) Defina $\dashv\vdash_T$
 Sea $T=(\Sigma,\tau)$ una teoría. Podemos definir la siguiente relación binaria sobre $S^{\tau}$ (conjunto de las sentencias de tipo $\tau$):
 $$
@@ -405,18 +407,18 @@ Un conjunto $S\subseteq L$ es llamado subuniverso de $(L,\mathsf{s},\mathsf{i},^
 
 Dada $\mathbf{J}\in Just^{+}$ definamos
 $$
-\mathcal{B}^{\mathbf{J}}=\{\left\langle i,j\right\rangle :1\leq i\leq j\leq n(\mathbf{J}) \; \land \; \exists k\ \mathbf{J}_{i}=\text{HIPOTESIS}\bar{k} \; \land \; \mathbf{J}_{j}=\text{TESIS}\bar{k}\alpha\text{ para algún }\alpha\in
-JustBas\}
+\mathcal{B}^{\mathbf{J}}=\{\left\langle i,j\right\rangle :1\leq i\leq j\leq n(\mathbf{J}) \; \land \; \exists k (\ J_{i}=\text{HIPOTESIS}\bar{k} \; \land \; J_{j}=\text{TESIS}\bar{k}\alpha\text{, para algún }\alpha\in
+JustBas) \}
 $$
 
-Sea $(\boldsymbol{\varphi},\mathbf{J})$ un par adecuado de tipo $\tau$. Si $\left\langle i,j\right\rangle \in\mathcal{B}^{\mathbf{J}}$, entonces $\boldsymbol{\varphi}_{i}$ será la hipótesis del bloque $\left\langle i,j\right\rangle$ en $(\boldsymbol{\varphi},\mathbf{J})$ y $\boldsymbol{\varphi}_{j}$ será **la tesis del bloque $\left\langle i,j\right\rangle$ en $(\boldsymbol{\varphi},\mathbf{J})$**.
+Sea $(\boldsymbol{\varphi},\mathbf{J})$ un par adecuado de tipo $\tau$. Si $\left\langle i,j\right\rangle \in\mathcal{B}^{\mathbf{J}}$, entonces $\varphi_{i}$ será la hipótesis del bloque $\left\langle i,j\right\rangle$ en $(\boldsymbol{\varphi},\mathbf{J})$ y $\varphi_{j}$ será **la tesis del bloque $\left\langle i,j\right\rangle$ en $(\boldsymbol{\varphi},\mathbf{J})$**.
 
 ### (2) Defina cuando una teoría de primer orden $(\Sigma, \tau)$ es consistente
 Una teoría $(\Sigma,\tau)$ será inconsistente cuando haya una sentencia $\varphi$ tal que $(\Sigma,\tau)\vdash(\varphi\wedge\lnot\varphi)$. Una teoría $(\Sigma,\tau)$ será **consistente** cuando no sea inconsistente.
 
 ### (3) Dada una teoría elemental $(\Sigma, \tau)$ y una sentencia elemental pura $\varphi$ de tipo $\tau$, defina "prueba elemental de $\varphi$ en $(\Sigma, \tau)$"
 Una prueba elemental de $\varphi$ en $(\Sigma,\tau)$ será una prueba de $\varphi$ que posea las siguientes características:
-1. En la prueba se parte de una estructura de tipo $\tau$, fija pero arbitraria en el sentido que lo único que sabemos es que ella es una estructura que satisface los axiomas de $\Sigma$ (o sea esta es la única información particular que podemos usar).
+1. En la prueba se parte de una estructura de tipo $\tau$, fija pero arbitraria la cual satisface los axiomas de $\Sigma$ (es la única información particular que podemos usar durante la prueba elemental).
 2. Las deducciones en la prueba son muy simples y obvias de justificar con mínimas frases en castellano.
 3. En la escritura de la prueba lo concerniente a la matemática misma se expresa usando solo sentencias elementales de tipo $\tau$.
 
@@ -436,8 +438,8 @@ Una prueba elemental de $\varphi$ en $(\Sigma,\tau)$ será una prueba de $\varph
 
 #### Definiciones y Teoremas utilizados para concretar cada punto
 1. Definicion de tipo ($\tau$), variables, estructura de tipo $\tau$ ($\mathbb{A}$), términos ($T^\tau$), fórmulas ($F^\tau$) y la extensión de $\tau$ por nombres de constante.
-2. Definición de asignación, valor de un termino, relación $\models$, sentencias universalmente válidas y equivalencia de fórmulas.
-3. Definición de teoría elemental, reglas universales, axiomas lógicos, justificaciones, concatenaciones balanceadas, pares adecuados, prueba formal, nombres de constante auxiliare y teorema.
+2. Definición de asignación, valor de un termino, relación $\models$ y equivalencia de fórmulas.
+3. Definición de sentencias universalmente válidas, teoría elemental, axiomas lógicos, reglas universales, justificaciones, concatenaciones balanceadas de justificaciones, pares adecuados, nombres de constante auxiliares, prueba formal y teorema.
 4. Consecuencia del Teorema de Corrección y el Teorema de Completitud de Godel.
 
 
@@ -451,9 +453,9 @@ $$ (x,y)\in f \wedge (x,z)\in f \implies y=z $$
 
 - Convención Notacional 1: Dado $x\in D_{f}$, usaremos $f(x)$ para denotar al único $y\in I_{f}$ tal que $(x,y)\in f$.
 
-- Convención Notacional 2: Escribiremos $f:S\subseteq A\rightarrow B$ para expresar que $f$ es una función tal que $D_{f}=S\subseteq A$ y $I_{f}\subseteq B$. También escribiremos $f:A\rightarrow B$ para expresar que $f$ es una función tal que $D_{f}=A$ y $I_{f}\subseteq B$. En tal contexto llamaremos a $B$ conjunto de llegada. Por supuesto $B$ no esta determinado por $f$ ya que solo debe cumplir $I_{f}\subseteq B$. Es decir que cualquier conjunto $B$ que contenga a $I_{f}$ es un conjunto de llegada de $f$.
+- Convención Notacional 2: Escribiremos $f:S\subseteq A\rightarrow B$ para expresar que $f$ es una función tal que $D_{f}=S\subseteq A$ y $I_{f}\subseteq B$. También escribiremos $f:A\rightarrow B$ para expresar que $f$ es una función tal que $D_{f}=A$ y $I_{f}\subseteq B$. En tal contexto llamaremos a $B$ conjunto de llegada ($B$ no esta determinado por $f$ ya que solo debe cumplir $I_{f}\subseteq B$).
 
-- Convención Notacional 3: Muchas veces para definir una función $f$, lo haremos dando su dominio y su regla de asignación, es decir, especificaremos en forma precisa que conjunto es el dominio de $f$ y además especificaremos en forma precisa quien es $f(x)$ para cada $x$ de dicho dominio. Obviamente esto determina por completo a la función $f$ ya que siempre se da $f=\{(x,f(x)):x\in D_{f}\}$.
+- Convención Notacional 3: Muchas veces para definir una función $f$, lo haremos especificaremos en forma precisa que conjunto es el dominio de $f$ y además especificaremos en forma precisa quien es $f(x)$ para cada $x$ de dicho dominio. Esto determina por completo a la función $f$ ya que siempre se da $f=\{(x,f(x)):x\in D_{f}\}$.
 
 
 ---

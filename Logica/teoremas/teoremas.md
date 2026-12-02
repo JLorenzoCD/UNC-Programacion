@@ -712,7 +712,7 @@ Sea $(\Sigma, \tau)$ una teoría.
 ### Lema
 Sea $(L, s, i)$ un reticulado terna y sea $\theta$ una congruencia de $(L, s, i)$. Entonces:
 1. $(L/\theta, \tilde{s}, \tilde{i})$ es un reticulado terna.
-2. El orden parcial $\tilde{\le}$ asociado al reticulado terna $(L/\theta, \tilde{s}, \tilde{i})$ cumple $$x/\theta \le y/\theta \; \Longleftrightarrow \; y\theta(x \ s \ y)$$
+2. El orden parcial $\tilde{\le}$ asociado al reticulado terna $(L/\theta, \tilde{s}, \tilde{i})$ cumple $$x/\theta \tilde{\le} y/\theta \; \Longleftrightarrow \; y\theta(x \ s \ y)$$
 
 #### Proof
 Recordemos las definiciones:
@@ -768,7 +768,7 @@ Llamaremos $(*)$ al *Lema Carácter recursivo de la notación $\mathbb{A} \model
 Supongamos que $F: \mathbb{A} \rightarrow \mathbb{B}$ es un isomorfismo. Sea $\varphi \in F_k^\tau$. Entonces $\mathbb{A} \models \varphi[a_1, \dots, a_n] \; \Longleftrightarrow \; \mathbb{B} \models \varphi[F(a_1), \dots, F(a_n)]$ para cada $a_1, \dots, a_n \in A$.
 
 **$\text{Enu}_0$**: </br>
-Sea $\varphi =_d \varphi(v_1, \dots, v_n) \in F_0^\tau$ y $a_1, \dots, a_n \in \mathbb{A}$. Por definición de $F_0^\tau$ tenemos dos casos:
+Sea $\varphi =_d \varphi(v_1, \dots, v_n) \in F_0^\tau$ y $a_1, \dots, a_n \in A$. Por definición de $F_0^\tau$ tenemos dos casos:
 - Si $\varphi = (t \equiv s)$ con $t, s \in T^\tau$: Por convención notacional tenemos $t =_d t(v_1, \dots, v_n)$ y $s =_d s(v_1, \dots, v_n)$.
   $$
   \begin{aligned}

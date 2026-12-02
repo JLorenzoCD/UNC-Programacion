@@ -9,7 +9,7 @@ Sea $(\Sigma, \tau)$ una teoría.
 ### Lema
 Sea $(L, s, i)$ un reticulado terna y sea $\theta$ una congruencia de $(L, s, i)$. Entonces:
 1. $(L/\theta, \tilde{s}, \tilde{i})$ es un reticulado terna.
-2. El orden parcial $\tilde{\le}$ asociado al reticulado terna $(L/\theta, \tilde{s}, \tilde{i})$ cumple $$x/\theta \le y/\theta \; \Longleftrightarrow \; y\theta(x \ s \ y)$$
+2. El orden parcial $\tilde{\le}$ asociado al reticulado terna $(L/\theta, \tilde{s}, \tilde{i})$ cumple $$x/\theta \tilde{\le} y/\theta \; \Longleftrightarrow \; y\theta(x \ s \ y)$$
 
 #### Proof
 Recordemos las definiciones:

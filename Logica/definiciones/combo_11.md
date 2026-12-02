@@ -9,6 +9,6 @@
 
 #### Definiciones y Teoremas utilizados para concretar cada punto
 1. Definicion de tipo ($\tau$), variables, estructura de tipo $\tau$ ($\mathbb{A}$), términos ($T^\tau$), fórmulas ($F^\tau$) y la extensión de $\tau$ por nombres de constante.
-2. Definición de asignación, valor de un termino, relación $\models$, sentencias universalmente válidas y equivalencia de fórmulas.
-3. Definición de teoría elemental, reglas universales, axiomas lógicos, justificaciones, concatenaciones balanceadas, pares adecuados, prueba formal, nombres de constante auxiliare y teorema.
+2. Definición de asignación, valor de un termino, relación $\models$ y equivalencia de fórmulas.
+3. Definición de sentencias universalmente válidas, teoría elemental, axiomas lógicos, reglas universales, justificaciones, concatenaciones balanceadas de justificaciones, pares adecuados, nombres de constante auxiliares, prueba formal y teorema.
 4. Consecuencia del Teorema de Corrección y el Teorema de Completitud de Godel.
