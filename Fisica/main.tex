@@ -1,0 +1,227 @@
+\documentclass[8pt,twocolumn]{extarticle}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage[a4paper, landscape, margin=1cm]{geometry}
+\usepackage{amsmath, amssymb, physics, multicol, tabularx}
+
+\setlength{\columnsep}{0.8cm}
+\pagestyle{empty}
+
+\begin{document}
+
+\section*{General}
+$\vec{A}\cdot\vec{B} = AB\cos\theta = A_x B_x + A_y B_y, \quad | |\vec{A}\times\vec{B}| = AB\sin\theta$ \\
+$360^\circ = 2\pi\text{ rad}, \quad l=r\theta, \quad P_{circulo} = 2\pi r, \quad A_{circulo} = \pi r^2$ \\
+
+$A \cdot \sin (x \cdot B + \phi), \text{ siendo} \text{A = amplitud, x} \cdot \text{B = frecuencia y } \phi = \text{ la face inicial}$
+
+\section*{Unidades}
+\begin{center}
+\footnotesize 
+\setlength{\tabcolsep}{4pt} 
+\renewcommand{\arraystretch}{1.4} % Filas más altas y con mejor respiro
+\begin{tabular}{|l|c|l|c|l|}
+\hline
+\textbf{Magnitud} & \textbf{Símb.} & \textbf{Unidad} & \textbf{Símb. (U)} & \textbf{Equivalencia} \\ \hline
+Fuerza & $F$ & Newton & $\text{N}$ & $\frac{\text{kg}\cdot\text{m}}{\text{s}^2}$ \\ \hline
+Energía / Trabajo & $E/W$ & Joule & $\text{J}$ & $\text{N}\cdot\text{m}$ \\ \hline
+Impulso &$\vec{p}$ & — & — &  $\frac{\text{kg}\cdot\text{m}}{\text{s}} = \text{N}\cdot\text{s}$ \\ \hline
+Potencia & $P$ & Watt & $\text{W}$ & $\text{V}\cdot\text{A} = \frac{\text{J}}{\text{s}}$ \\ \hline
+Carga eléctrica & $q$ & Coulomb & $\text{C}$ & — \\ \hline
+Corriente eléc. & $I$ & Ampere & $\text{A}$ & $\frac{\text{C}}{\text{s}}$ \\ \hline
+Voltaje / Potencial & $V$ & Volt & $\text{V}$ & $\frac{\text{J}}{\text{C}}$ \\ \hline
+Resistencia eléc. & $R$ & Ohm & $\Omega$ & $\frac{\text{V}}{\text{A}}$ \\ \hline
+Capacitancia & $C$ & Faradio & $\text{F}$ & $\frac{\text{C}}{\text{V}}$ \\ \hline
+Campo eléctrico & $E$ & — & — & $\frac{\text{N}}{\text{C}}$ \\ \hline
+Flujo eléctrico & $\Phi_E$ & — & — & $\frac{\text{N}}{\text{C}}\cdot\text{m}^2$ \\ \hline
+Campo magnético & $B$ & Tesla & $\text{T}$ & $\frac{\text{N}\cdot\text{s}}{\text{C}\cdot\text{m}}$ \\ \hline
+Flujo magnético & $\Phi_B$ & Weber & $\text{Wb}$ & $\text{T}\cdot\text{m}^2$ \\ \hline
+Presión & $P$ & Pascal & $\text{Pa}$ & $\frac{\text{N}}{\text{m}^2}$ \\ \hline
+Capacidad calorifica & $C$ & — & — & $\frac{\text{J}}{\text{K}}$ \\ \hline
+Capacidad calorifica especifica & $C_e$ & — & — & $\frac{\text{J}}{\text{K}\cdot\text{kg}}$ \\ \hline
+\end{tabular}
+\end{center}
+\normalsize
+
+% --- Tabla 1: Partículas ---
+\section*{Partículas Elementales}
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Partícula} & \textbf{Carga} & \textbf{Masa} \\ \hline
+Electrón ($e^-$) & $-1{,}6\times 10^{-19} \text{ C}$ & $9{,}1\times 10^{-31} \text{ kg}$ \\ \hline
+Protón ($p$ o $p^+$) & $+1{,}6\times 10^{-19} \text{ C}$ & $1{,}6\times 10^{-27} \text{ kg}$ \\ \hline
+Neutrón ($n$ o $n^0$) & $0$ & $1{,}6\times 10^{-27} \text{ kg}$ \\ \hline
+\end{tabular}
+\end{center}
+\normalsize
+
+% --- Tabla 2: Constantes Físicas ---
+\section*{Constantes}
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|l|c|l|l|}
+\hline
+\textbf{Constante} & \textbf{Símb.} & \textbf{Valor numérico} & \textbf{Unidad} \\ \hline
+Permitividad eléctrica (vacío) & $\varepsilon_0$ & $8{,}85 \times 10^{-12}$ & $\frac{\text{C}^2}{\text{N}\cdot\text{m}^2}$ \\ \hline
+Constante de Coulomb (vacío) & $k_e$ & $\frac{1}{4\pi\varepsilon_0} \approx 8{,}99 \times 10^9$ & $\frac{\text{N}\cdot\text{m}^2}{\text{C}^2}$ \\ \hline
+Permeabilidad magnética (vacío) & $\mu_0$ & $4\pi \times 10^{-7}$ & $\frac{\text{T}\cdot\text{m}}{\text{A}}$ \\ \hline
+Gravitación universal & $G$ & $6{,}67\times 10^{-11}$ & $\frac{\text{m}^3}{\text{kg}\cdot \text{s}^2}$ \\ \hline
+cte universal de los gases ideales & $R$ & $8{,}314$ & $\frac{\text{J}}{\text{mol}\cdot\text{K}}$ \\ \hline
+\end{tabular}
+\end{center}
+\normalsize
+
+Nro de Avogadro ($N_A$): 1 mol = 6,022$\times 10^{23}$; \quad Calorias: 1 cal = 4,1868 J
+
+\section*{Movimiento}
+\begin{itemize}
+    \item \textbf{MRU:} $v$ es cte, $x(t) = x_0 + vt$
+    \item \textbf{MRUV:} $a$ es cte, $x(t) = x_0 + v_0t + at^2/2, \quad v(t) = v_0 + at$
+    \item \textbf{Tiro vertical (MRUV):} $a = -g, \quad t_{caida}=\sqrt{\frac{2h}{g}}, \quad v(t_{caida})= - \sqrt{2hg}, \quad v_f^2 = v_0^2 + 2a \Delta x$
+    \item \textbf{Tiro parabólico:} $\vec{r} = x(t) \cdot \widehat{i} + y(t) \cdot \widehat{j}, \quad t_{max\_altura} = V_{0, Y} / g$
+
+    \item \textbf{Mov. circular:}
+    \newline • $\vec{r} = R  \widehat{r}(t), \quad \widehat{r}(t) = \cos(\theta(t)) \cdot \widehat{i} + \sin(\theta(t)) \cdot \widehat{j}, \quad |\vec{v}| = v = R|w(t)| $
+    \newline • $\vec{a_t}(t) = a_x \cdot \widehat{i} + a_y \cdot \widehat{j} = a_t \cdot \widehat{t} +  a_n \cdot \widehat{n} = a_t \cdot \widehat{v} +  a_n \cdot \widehat{r}$
+    \newline • $a_t$ cambia modulo y sentido, no dirección.
+    \newline • $a_n$ cambia dirección y sentido, no modulo.
+    \newline • $a_t = \gamma(t) R \; \land\;  a_n = w(t)^2 R$
+    \newline • $v = R w \implies w = v/R \implies a_n = a_c = v^2/R$
+
+    \item \textbf{Mov. osilatorio armonico:}
+    \newline • $x(t) = x_m \sin (w t + \phi_0) + x_e, \quad v(t) =  x_m w \cos (w t + \phi_0), \quad a(t) = - x_m  w^2  \sin (w t + \phi_0) $
+    \newline • $w^2 = k/m, \quad a = w^2x , \quad x_m = \sqrt{x^2_0 + \frac{v^2_0}{w^2}}, \quad v_{max} = x_mw, \quad a_{max} = x_mw^2$
+    
+\end{itemize}
+
+\section*{Fuerza}
+\begin{itemize}
+    \item Rozamiento: $f_e \le \mu_eN, \quad f_d = \mu_dN$; \quad Ley de Hooke $\vec{F}_R = -k\Delta x$
+    \item Ley Gravitatoria universal: $|\vec{F}_M| = |\vec{F}_m| = \frac{MmG}{r^2}$
+
+    \item \textbf{Energía/Trabajo}: $W = \int_{x_0}^{x_f} \vec{F}(x) \vec{dx} = F \Delta r \cos(\theta), \quad W = F_x\Delta x = \Delta E_c,\quad E_{mec} = E_p + E_c,$
+    \newline $E_c = \frac{1}{2}mv^2, \quad E_{p, R} = \frac{k(\Delta x)^2}{2},\quad E_{p, P} = mg \Delta y, \quad W = \Delta E_{mec} = \Delta E_c + \Delta E_p, \quad W = - \Delta E_p,$
+    \newline $W_{rozamiento} = - f_d \Delta x$
+
+    \item Impulso: $\frac{\vec{dP}}{dt} = 0 \implies \vec{P} \text{ es cte}, \quad \vec{P} = M \vec{v}_{cm}, \quad M = \Sigma \; m_i, \quad \vec{v}_{cm} = \frac{\Sigma \; m_i\vec{v}_i}{M}$
+    \newline  • $\Delta E < 0 \implies \text{plástico} \implies v = \frac{p_1^i + p_2^i}{m_1 + m_2},$
+    \newline  • $\Delta E = 0 \implies \text{elástico} \implies v_i^f = \frac{m_i - m_j}{m_i +m_j}v_i^0 + \frac{2m_j}{m_i+m_j} v_j^0, \; (i=1 \land j= 2) \lor (i=2 \land j= 1)$
+    
+\end{itemize}
+
+\section*{Electrostática}
+\begin{itemize}
+    \item $\vec{F}_C = k \frac{qQ}{r^2}\hat{r}$
+    \item $\vec{E} = \frac{\vec{F}_C}{Q} = k\frac{q}{r^2}\hat{r} = k \int \frac{\hat{r}}{r^2} dq$
+    \item \textbf{Distribuciones continuas:}
+    \newline • Lineal ($\lambda$): \quad $dq = \lambda dl \implies E = \frac{\lambda}{2\pi \varepsilon_0 r}$
+    \newline 
+    \newline • Superficial ($\sigma$): \quad $dq = \sigma dA \implies E = \frac{\sigma}{2\varepsilon_0}$
+    \newline • Volumétrica ($\rho$): \quad $dq = \rho dV \implies E(r) = \begin{cases} \frac{Qr}{4\pi\varepsilon_0 R^3} & r < R \\ \frac{Q}{4\pi\varepsilon_0 r^2} & r > R \end{cases}$
+    \item \textbf{Potencial y Trabajo:} \quad $V = k\frac{Q}{r}, \quad \Delta V = -\int_A^B \vec{E}\cdot d\vec{s}, \quad W_E = -q\Delta V = -\Delta U$
+    \item \textbf{Energía potencial del sistema:} \quad $U = k \sum \frac{q_i Q_j}{r_{ij}}$
+\end{itemize}
+
+\section*{Capacitores}
+\begin{itemize}
+    \item $Q = C \Delta V$
+    \item \textbf{Geometrías:}
+    \newline • \textbf{Planar:} \quad $C = \frac{\varepsilon_0 A}{d}, \quad E = \frac{\sigma}{\varepsilon_0} = \frac{Q}{A\varepsilon_0}, \quad \Delta V = E\cdot d$
+    \newline • \textbf{Cilíndrico:} \quad $C = \frac{l}{2k \ln(a/b)}$
+    \newline • \textbf{Esférico:} \quad $C = \frac{ab}{k(b-a)}$
+    \newline • \textbf{Con dieléctrico ($k > 1$):} \quad $C' = k C_0, \quad \Delta V = \frac{\Delta V_0}{k}$
+    \item \textbf{Energía almacenada:} \quad $U = \frac{1}{2} C (\Delta V)^2 = \frac{Q^2}{2C}$
+    \item \textbf{Transitorios en circuitos RC:}
+    \newline • \textbf{Carga:} \quad $q(t) = \varepsilon C (1 - e^{-t/RC}), \quad i(t) = \frac{\varepsilon}{R} e^{-t/RC}, \quad \Delta V_c(t) = \varepsilon (1 - e^{-t/RC})$
+    \newline • \textbf{Descarga:} \quad $q(t) = Q e^{-t/RC}, \quad i(t) = -i_0 e^{-t/RC}, \quad \Delta V_c(t) = \Delta V_0 e^{-t/RC}$
+\end{itemize}
+
+\section*{Corriente Eléctrica y Circuitos}
+\begin{itemize}
+    \item \textbf{Definiciones y Leyes:} \quad $I = \frac{dQ}{dt}, \quad R = \rho\frac{l}{A}, \quad \Delta V = RI$
+    \item \textbf{Potencia eléctrica:} \quad $P = VI = I^2R = \frac{V^2}{R}$
+    \item \textbf{Asociación de componentes:}
+\end{itemize}
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|l|l|l|}
+\hline
+& \textbf{Serie} & \textbf{Paralelo} \\ \hline
+\textbf{Capacitores} & $\frac{1}{C_{eq}} = \frac{1}{C_1} + \frac{1}{C_2}$ & $C_{eq} = C_1 + C_2$ \\ \hline
+\textbf{Resistencias} & $R_{eq} = R_1 + R_2$ & $\frac{1}{R_{eq}} = \frac{1}{R_1} + \frac{1}{R_2}$ \\ \hline
+\textbf{Voltajes / Corrientes} & $\Delta V = \Delta V_1 + \Delta V_2, \quad$ \newline $I_1 = I_2$ & $\Delta V = \Delta V_1 = \Delta V_2, \quad$ \newline $I = I_1 + I_2$ \\ \hline
+\end{tabular}
+\end{center}
+\normalsize
+
+\section*{Magnetostática}
+\begin{itemize}
+    \item \textbf{Fuerza de Lorentz:} $\vec{F}_B = q\vec{v} \times \vec{B} \implies B = \frac{F_B}{|q|v\sin\theta}$
+    \item \textbf{Movimiento en $\vec{B}$ uniforme:}
+    \newline • $F_c = ma_c = m\frac{v^2}{R} = qvB = F_B$
+    \newline • $\omega = \frac{v}{R} = \frac{qB}{m}, \quad T = \frac{2\pi}{\omega}, \quad f = \frac{1}{T}$
+    \newline • Selector de velocidad: $F_E = F_B \implies v = \frac{E}{B}$
+    \item \textbf{Fuerza sobre conductores:} ($|\vec{L}| = L$, da dirección y sentido de corriente)
+    \newline • Recto: $\vec{F}_B = I\vec{L} \times \vec{B}$
+    \newline • Arbitrario: $\vec{F}_B = \int_a^b d\vec{L} \times \vec{B}$
+    \item \textbf{Torque y Momento Magnético ($\vec{\mu}$):}
+    \newline • $\tau = I A B, \quad \vec{\tau} = I \vec{A} \times \vec{B}$
+    \newline • $\vec{\mu} = I\vec{A} \implies \vec{\tau} = \vec{\mu} \times \vec{B}$ \quad ($N$ espiras $\implies \vec{\mu} = NI\vec{A}$)
+    \newline • Energía potencial: $U = - \vec{\mu} \cdot \vec{B}$
+\end{itemize}
+
+\section*{Fuentes de Campo e Inducción}
+\begin{itemize}
+    \item \textbf{Fuentes de Campo Magnético:}
+    \newline • Rectilíneo infinito: \quad $B = \frac{\mu_0 I}{2\pi r}$
+    \newline • Espira circular de radio $a$ (en su eje a distancia $x$): \quad $B_x = \frac{\mu_0 I a^2}{2(a^2 + x^2)^{3/2}}$
+    \newline • Solenoide: \quad $B = \mu_0 n I, \quad (n = N/l)$
+    \newline • Toroide de radio $r$: \quad $B = \frac{\mu_0 N I}{2\pi r}$
+    \newline • Fuerza entre conductores paralelos: \quad $F = \frac{\mu_0 I_1 I_2 L}{2\pi a}$
+    \item \textbf{Inducción electromagnética} (espira móvil en $\vec{B}$ uniforme y $v$ cte):
+    \newline • $\Phi_B = B L v t \implies |\varepsilon| = B L v$
+    \newline • Potencia disipada: \quad $P = \frac{(BLv)^2}{R}$
+    \newline • Fuerza externa necesaria: \quad $F_a = \frac{(B L)^2 v}{R}$
+\end{itemize}
+
+\section*{Termodinamica}
+\begin{itemize}
+    \item $T_c = T - 273{,}15, \quad T_F = \frac{9}{5} T_c + 32 \text{°} F, \quad \Delta T_c = \Delta T = \frac{5}{9}\Delta T_F$
+    \item Coeficiente de expancion lineal ($\alpha$):  $\Delta L = \alpha L_i \Delta T$
+    \item Coeficiente de expancion volumetrica ($\beta$): $\Delta V = \beta V_i \Delta T$
+    \item Nro de moles (n) de una sustancia con masa (m), con masa molar (M): $n = \frac{m}{M}$
+    \item Convencion de signos para el calor (Q):
+    \newline  • $T_{Sistema} = T_{Entorno} \implies Q=0$
+    \newline  • $T_{Sistema} < T_{Entorno} \implies Q>0$
+    \newline  • $T_{Sistema} > T_{Entorno} \implies Q<0$
+    \item Calor: $Q = C_e m \Delta T\quad C = C_e m$
+    \item Calor latente: $Q = \pm L m$
+    \item Calorimetria: $Q_{transferido} + Q_{recibido} = 0$
+    \item Ecuacion de estado para un gas ideal: $PV = nRT$
+    \item \textbf{Trabajo de un gas ideal}:
+    \newline  • $W = - \int_{V_i}^{V_f} P \; dV$
+    \newline  • Proceso isobárico (P cte): $ W=-P \Delta V $, \quad Proceso isovolumétrico (V cte): $ W=0 $, \quad Proceso isotérmico (T cte): $ W= nRT\ln(\frac{V_i}{V_f})$
+    \newline  • $W_T > 0 \implies \text{el gas realiza trabajo neto sobre el entorno},$
+    \newline  • $W_T < 0 \implies \text{el entorno realiza trabajo neto sobre el gas}$
+    
+\end{itemize}
+
+\section*{Leyes}
+\begin{itemize}
+    \item \textbf{Primer ley:} $v$ cte $\implies \Sigma \vec{F} = 0$, \quad \textbf{Segunda ley:} $\Sigma \vec{F} = m\vec{a}$, \quad \textbf{Tercera ley:} $\vec{F}_{1,2} + \vec{F}_{2, 1} = 0$
+    \item \textbf{Faraday-Lenz:} \quad $\Phi_B = \oint \vec{B}\cdot d\vec{A}, \quad \varepsilon = -\frac{d\Phi_B}{dt} = \oint \vec{E}\cdot d\vec{s}$
+    \item \textbf{Gauss:} \quad $\Phi_E = \oint \vec{E}\cdot d\vec{A} = \frac{Q_{enc}}{\varepsilon_0}, \quad \Phi_B = \oint \vec{B}\cdot d\vec{A} = 0$
+    \item \textbf{Ampère-Maxwell:} \quad $\oint \vec{B}\cdot d\vec{s} = \mu_0 I_{enc} + \mu_0\varepsilon_0\frac{d\Phi_B}{dt}$
+    \item \textbf{Biot-Savart:} \quad $d\vec{B} = \frac{\mu_0}{4\pi}I\frac{d\vec{L}\times\hat{r}}{r^2}, \quad \vec{B} = \int_a^b d\vec{B}$
+    \item \textbf{Kirchhoff:} \quad $\sum I_n = 0$ (Nodos), \quad $\sum \Delta V_l = 0$ (Lazos)
+\end{itemize}
+
+\end{document}
